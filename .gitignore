@@ -1,0 +1,23 @@
+# 📄 **.gitignore**
+```gitignore
+
+# Compilados
+*.exe
+*.out
+*.o
+
+# Backup e temporários
+*.bak
+*.tmp
+*.swp
+
+# Arquivos de log
+*.log
+
+# Configurações do VSCode
+.vscode/
+*.code-workspace
+
+# Sistema
+.DS_Store
+Thumbs.db
